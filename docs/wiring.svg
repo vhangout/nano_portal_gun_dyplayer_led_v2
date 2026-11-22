@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 710" width="1040" height="710" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <rect width="1040" height="710" fill="#ffffff"/>
+  <text x="520" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Portal Gun – wiring diagram</text>
+
+  <!-- ===== Power rails ===== -->
+  <line x1="60" y1="60" x2="960" y2="60" stroke="#d32f2f" stroke-width="3"/>
+  <text x="14" y="65" font-size="13" font-weight="bold" fill="#d32f2f">+5V</text>
+  <line x1="60" y1="650" x2="960" y2="650" stroke="#222" stroke-width="3"/>
+  <text x="14" y="655" font-size="13" font-weight="bold" fill="#222">GND</text>
+
+  <!-- ===== Arduino ===== -->
+  <rect x="330" y="90" width="140" height="470" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="400" y="320" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d47a1" transform="rotate(-90 400 320)">Arduino Nano / Micro</text>
+  <g font-size="13" fill="#0d47a1" font-weight="bold">
+    <text x="400" y="112" text-anchor="middle">5V</text>
+    <text x="400" y="548" text-anchor="middle">GND</text>
+    <text x="340" y="145">D3</text>
+    <text x="340" y="235">D6</text>
+    <text x="340" y="295">D7</text>
+    <text x="340" y="355">D8</text>
+    <text x="340" y="415">D9</text>
+    <text x="460" y="205" text-anchor="end">D10</text>
+    <text x="460" y="295" text-anchor="end">D4</text>
+  </g>
+  <!-- Arduino power -->
+  <line x1="400" y1="90" x2="400" y2="60" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="400" y1="560" x2="400" y2="650" stroke="#222" stroke-width="2.5"/>
+
+  <!-- ===== LED strip ===== -->
+  <rect x="40" y="100" width="160" height="80" rx="6" fill="#f1f8e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="112" y="140" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b5e20">WS2812 strip</text>
+  <text x="112" y="158" text-anchor="middle" font-size="12" fill="#1b5e20">14 LEDs</text>
+  <text x="80" y="118" text-anchor="middle" font-size="11" fill="#1b5e20">+5V</text>
+  <text x="80" y="174" text-anchor="middle" font-size="11" fill="#1b5e20">GND</text>
+  <text x="192" y="144" text-anchor="end" font-size="11" fill="#1b5e20">DIN</text>
+  <line x1="80" y1="100" x2="80" y2="60" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="80" y1="180" x2="80" y2="650" stroke="#222" stroke-width="2.5"/>
+  <line x1="200" y1="140" x2="330" y2="140" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="265" y="132" text-anchor="middle" font-size="11" fill="#2e7d32">LED data</text>
+
+  <!-- ===== Buttons (D6..D9 -> GND) ===== -->
+  <g stroke="#555" stroke-width="2.5" fill="none">
+    <!-- Blue -->
+    <line x1="330" y1="230" x2="252" y2="230"/><line x1="250" y1="230" x2="210" y2="214"/><line x1="204" y1="230" x2="80" y2="230"/>
+    <!-- Orange -->
+    <line x1="330" y1="290" x2="252" y2="290"/><line x1="250" y1="290" x2="210" y2="274"/><line x1="204" y1="290" x2="80" y2="290"/>
+    <!-- Speech -->
+    <line x1="330" y1="350" x2="252" y2="350"/><line x1="250" y1="350" x2="210" y2="334"/><line x1="204" y1="350" x2="80" y2="350"/>
+    <!-- Song -->
+    <line x1="330" y1="410" x2="252" y2="410"/><line x1="250" y1="410" x2="210" y2="394"/><line x1="204" y1="410" x2="80" y2="410"/>
+  </g>
+  <g fill="#555">
+    <circle cx="250" cy="230" r="3.5"/><circle cx="204" cy="230" r="3.5"/>
+    <circle cx="250" cy="290" r="3.5"/><circle cx="204" cy="290" r="3.5"/>
+    <circle cx="250" cy="350" r="3.5"/><circle cx="204" cy="350" r="3.5"/>
+    <circle cx="250" cy="410" r="3.5"/><circle cx="204" cy="410" r="3.5"/>
+  </g>
+  <g font-size="13" font-weight="bold">
+    <text x="140" y="222" text-anchor="middle" fill="#1565c0">BLUE</text>
+    <text x="140" y="282" text-anchor="middle" fill="#e65100">ORANGE</text>
+    <text x="140" y="342" text-anchor="middle" fill="#6a1b9a">SPEECH</text>
+    <text x="140" y="402" text-anchor="middle" fill="#2e7d32">SONG</text>
+  </g>
+
+  <!-- ===== DY-SV17F ===== -->
+  <rect x="700" y="100" width="160" height="500" rx="8" fill="#fff8e1" stroke="#ef6c00" stroke-width="2"/>
+  <text x="780" y="355" text-anchor="middle" font-size="15" font-weight="bold" fill="#e65100" transform="rotate(-90 780 355)">DY-SV17F</text>
+  <g font-size="12" fill="#bf360c" font-weight="bold">
+    <text x="740" y="120" text-anchor="middle">V5</text>
+    <text x="740" y="590" text-anchor="middle">GND</text>
+    <text x="708" y="204">TX/IO0</text>
+    <text x="708" y="294">RX/IO1</text>
+    <text x="708" y="384">V33</text>
+    <text x="708" y="434">CON3</text>
+    <text x="708" y="484">CON2</text>
+    <text x="708" y="534">CON1</text>
+    <text x="852" y="164" text-anchor="end">SPK+</text>
+    <text x="852" y="214" text-anchor="end">SPK-</text>
+  </g>
+  <!-- DY power -->
+  <line x1="740" y1="100" x2="740" y2="60" stroke="#d32f2f" stroke-width="2.5"/>
+  <line x1="740" y1="600" x2="740" y2="650" stroke="#222" stroke-width="2.5"/>
+
+  <!-- UART lines -->
+  <line x1="470" y1="200" x2="700" y2="200" stroke="#6a1b9a" stroke-width="2.5"/>
+  <text x="585" y="192" text-anchor="middle" font-size="11" fill="#6a1b9a">DY TX → Arduino RX (D10)</text>
+  <line x1="470" y1="290" x2="560" y2="290" stroke="#6a1b9a" stroke-width="2.5"/>
+  <rect x="560" y="283" width="40" height="14" fill="#fff" stroke="#6a1b9a" stroke-width="2"/>
+  <line x1="600" y1="290" x2="700" y2="290" stroke="#6a1b9a" stroke-width="2.5"/>
+  <text x="580" y="274" text-anchor="middle" font-size="11" font-weight="bold" fill="#6a1b9a">1 kΩ</text>
+  <text x="585" y="312" text-anchor="middle" font-size="11" fill="#6a1b9a">Arduino TX (D4) → DY RX</text>
+
+  <!-- CON3 -> 3.3 V (V33) through 10k -->
+  <g stroke="#ef6c00" stroke-width="2.5" fill="none">
+    <polyline points="700,380 640,380 640,392"/>
+    <polyline points="640,418 640,430 700,430"/>
+  </g>
+  <rect x="633" y="392" width="14" height="26" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
+  <text x="625" y="409" text-anchor="end" font-size="11" font-weight="bold" fill="#ef6c00">10 kΩ</text>
+
+  <!-- CON2 / CON1 -> GND through 10k -->
+  <g stroke="#ef6c00" stroke-width="2.5" fill="none">
+    <line x1="700" y1="480" x2="660" y2="480"/><line x1="620" y1="480" x2="580" y2="480"/>
+    <line x1="700" y1="530" x2="660" y2="530"/><line x1="620" y1="530" x2="580" y2="530"/>
+  </g>
+  <rect x="620" y="474" width="40" height="12" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
+  <rect x="620" y="524" width="40" height="12" fill="#fff" stroke="#ef6c00" stroke-width="2"/>
+  <text x="640" y="468" text-anchor="middle" font-size="11" font-weight="bold" fill="#ef6c00">10 kΩ</text>
+  <text x="640" y="518" text-anchor="middle" font-size="11" font-weight="bold" fill="#ef6c00">10 kΩ</text>
+  <line x1="580" y1="480" x2="580" y2="650" stroke="#222" stroke-width="2.5"/>
+
+  <!-- Speaker -->
+  <line x1="860" y1="160" x2="912" y2="160" stroke="#555" stroke-width="2.5"/>
+  <line x1="860" y1="210" x2="912" y2="210" stroke="#555" stroke-width="2.5"/>
+  <rect x="912" y="150" width="16" height="70" fill="#eeeeee" stroke="#555" stroke-width="2"/>
+  <polygon points="928,150 960,125 960,245 928,220" fill="#eeeeee" stroke="#555" stroke-width="2"/>
+  <text x="935" y="265" text-anchor="middle" font-size="12" fill="#555">Speaker</text>
+
+  <!-- UART mode note -->
+  <rect x="880" y="340" width="150" height="130" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5"/>
+  <g font-size="11" fill="#bf360c">
+    <text x="890" y="360" font-weight="bold">UART mode (CON pins)</text>
+    <text x="890" y="380">CON1 → GND</text>
+    <text x="890" y="396">CON2 → GND</text>
+    <text x="890" y="412">CON3 → 3.3 V (V33)</text>
+    <text x="890" y="432">each via 10 kΩ</text>
+    <text x="890" y="452">DY logic is 3.3 V:</text>
+    <text x="890" y="466">Arduino TX via 1 kΩ</text>
+  </g>
+
+  <!-- Junction dots -->
+  <g fill="#222">
+    <circle cx="80" cy="230" r="4"/><circle cx="80" cy="290" r="4"/>
+    <circle cx="80" cy="350" r="4"/><circle cx="80" cy="410" r="4"/>
+    <circle cx="80" cy="650" r="4"/><circle cx="400" cy="650" r="4"/>
+    <circle cx="580" cy="650" r="4"/><circle cx="740" cy="650" r="4"/>
+    <circle cx="580" cy="480" r="4"/><circle cx="580" cy="530" r="4"/>
+  </g>
+  <g fill="#d32f2f">
+    <circle cx="80" cy="60" r="4"/><circle cx="400" cy="60" r="4"/><circle cx="740" cy="60" r="4"/>
+  </g>
+
+  <!-- Legend -->
+  <g font-size="12" fill="#222">
+    <line x1="60" y1="685" x2="90" y2="685" stroke="#d32f2f" stroke-width="3"/><text x="98" y="689">+5V</text>
+    <line x1="150" y1="685" x2="180" y2="685" stroke="#222" stroke-width="3"/><text x="188" y="689">GND</text>
+    <line x1="240" y1="685" x2="270" y2="685" stroke="#2e7d32" stroke-width="3"/><text x="278" y="689">LED data</text>
+    <line x1="350" y1="685" x2="380" y2="685" stroke="#6a1b9a" stroke-width="3"/><text x="388" y="689">UART (SoftwareSerial)</text>
+    <line x1="540" y1="685" x2="570" y2="685" stroke="#ef6c00" stroke-width="3"/><text x="578" y="689">DY mode-select resistors</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjM2U3ZTBkOC0zZGU5LTRjN2MtOTZjMi1kNTBkMmY2YTA5ODYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLxjs2kfKbj4x2/wKdXhpAUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZjE5MGRmYS1hODRjLTQwMGYtOWI0MC02Mzk3NDg2ZGVjZjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoECNNQp4L6I00XBCfU0xv9AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYeUKh9JoSFJZON82NyQFcmlDtpmd334khufy91AfbHakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA8Os0K5qgTDTsUFAT2cyVUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIA/eHZGVPn/ZSA7A+RKhX+qQDcyB5QqDMlqwmtzhcRj2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSNHZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMzZTdlMGQ4LTNkZTktNGM3Yy05NmMyLWQ1MGQyZjZhMDk4Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYxYmY0ODhjLWM4NGUtNGQ4Yy1hZmU1LTZjNmYxYjQxYzAwY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBh5QqH0mhIUlk43zY3JAVyaUO2mZ3ffiSG5/L3UB9sdqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggaclBkvTqjuIgTNTRm9sqXRFuOZ8m8I0Kqx4Wg0kNKuSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggxH2XghzADjce7Kw7xOcZRNuN9PZEhrBV/xsa/ahxeZZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMl346MPZO9WLnwgkBS4jn0ZQOS3U0ODs7oOmsPWMJOU9BbCZcooCECzUwxM57IJX1XdWFzHPrwJB3xxhY5E3pA=</c2pa:manifest></metadata></svg>
