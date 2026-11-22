@@ -44,7 +44,7 @@ The number of LEDs is set by `LED_NUM`. The animation code assumes the layout ab
 | Speech button | `8` |
 | Song button | `9` |
 | DY-SV17F RX (Arduino TX) | `4` (through 1 kΩ) |
-| DY-SV17F TX (Arduino RX) | `10` |
+| DY-SV17F TX (Arduino RX) | `5` |
 
 Buttons connect the pin to **GND** (`INPUT_PULLUP`), no external resistors needed.
 
@@ -117,7 +117,7 @@ Main settings are `#define`s at the top of the sketch.
 
 | Define | Default | Meaning |
 |---|---|---|
-| `DY_TX`, `DY_RX` | `4`, `10` | SoftwareSerial pins for the player |
+| `DY_TX`, `DY_RX` | `4`, `5` | SoftwareSerial pins for the player |
 | `LED_PIN` | `3` | LED strip data pin |
 | `BLUEBTN`, `ORANGEBTN`, `SPEECHBTN`, `SONGBTN` | `6`, `7`, `8`, `9` | Button pins |
 | `LED_NUM` | `14` | Number of LEDs |

@@ -19,7 +19,7 @@
     <text x="340" y="295">D7</text>
     <text x="340" y="355">D8</text>
     <text x="340" y="415">D9</text>
-    <text x="460" y="205" text-anchor="end">D10</text>
+    <text x="460" y="205" text-anchor="end">D5</text>
     <text x="460" y="295" text-anchor="end">D4</text>
   </g>
   <!-- Arduino power -->
