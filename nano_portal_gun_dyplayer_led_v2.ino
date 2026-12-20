@@ -62,7 +62,7 @@ uint8_t dyFailedPolls = 0;
 // ******************************************
 //         LED variables and constants
 // ******************************************
-#define LED_NUM 14    // number of LEDs (0-2 center, 3-13 ring)
+#define LED_NUM 15    // number of LEDs (0-2 center, 3-14 ring)
 #define LED_RING_MIN 3
 
 #define LED_IDLE_MIN 10
@@ -507,8 +507,8 @@ uint8_t pairIndex = 0;
 int pairIndexSpeed = 0;
 const int pairIndexDelay = 10; // pair movement speed
 uint8_t colorOffset = 0;
-// The ring has 11 pixels: one central and five symmetric pairs.
-const uint8_t pairsLED[][2] = {{8, 8}, {7, 9}, {6, 10}, {5, 11}, {4, 12}, {3, 13}};
+// The ring has 12 pixels: six symmetric pairs.
+const uint8_t pairsLED[][2] = {{8, 9}, {7, 10}, {6, 11}, {5, 12}, {4, 13}, {3, 14}};
 const uint8_t totalPairs = 6;
 const uint8_t pairDelay = 3;   // color step (like a speed)
 void pairedLight(bool start = false) {
